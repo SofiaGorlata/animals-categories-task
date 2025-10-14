@@ -14,6 +14,15 @@
 		831A47972E9BFCFF00BFD662 /* AnimalsTestAppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 831A47962E9BFCFF00BFD662 /* AnimalsTestAppTests.swift */; };
 		831A47A12E9BFCFF00BFD662 /* AnimalsTestAppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 831A47A02E9BFCFF00BFD662 /* AnimalsTestAppUITests.swift */; };
 		831A47A32E9BFCFF00BFD662 /* AnimalsTestAppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 831A47A22E9BFCFF00BFD662 /* AnimalsTestAppUITestsLaunchTests.swift */; };
+		831A47B22E9C039300BFD662 /* Animal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 831A47B12E9C039300BFD662 /* Animal.swift */; };
+		831A47B42E9C03FF00BFD662 /* AnimalsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 831A47B32E9C03FF00BFD662 /* AnimalsService.swift */; };
+		831A47BB2E9C1BB800BFD662 /* AnimalsFeature.swift in Sources */ = {isa = PBXBuildFile; fileRef = 831A47BA2E9C1BB800BFD662 /* AnimalsFeature.swift */; };
+		831A47C22E9C1F4100BFD662 /* ComposableArchitecture in Frameworks */ = {isa = PBXBuildFile; productRef = 831A47C12E9C1F4100BFD662 /* ComposableArchitecture */; };
+		831AFF9D2E9D31DD00CA41C6 /* AnimalsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 831AFF9C2E9D31DD00CA41C6 /* AnimalsListView.swift */; };
+		831AFFA22E9D4B9C00CA41C6 /* ImagePlaceholder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 831AFFA12E9D4B9C00CA41C6 /* ImagePlaceholder.swift */; };
+		831AFFA42E9D64D300CA41C6 /* AnimalTileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 831AFFA32E9D64D300CA41C6 /* AnimalTileView.swift */; };
+		831AFFA92E9E706100CA41C6 /* AnimalFactsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 831AFFA82E9E706100CA41C6 /* AnimalFactsView.swift */; };
+		831AFFAB2E9E708D00CA41C6 /* AnimalFactsFeature.swift in Sources */ = {isa = PBXBuildFile; fileRef = 831AFFAA2E9E708D00CA41C6 /* AnimalFactsFeature.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -44,6 +53,14 @@
 		831A479C2E9BFCFF00BFD662 /* AnimalsTestAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AnimalsTestAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		831A47A02E9BFCFF00BFD662 /* AnimalsTestAppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalsTestAppUITests.swift; sourceTree = "<group>"; };
 		831A47A22E9BFCFF00BFD662 /* AnimalsTestAppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalsTestAppUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		831A47B12E9C039300BFD662 /* Animal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Animal.swift; sourceTree = "<group>"; };
+		831A47B32E9C03FF00BFD662 /* AnimalsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalsService.swift; sourceTree = "<group>"; };
+		831A47BA2E9C1BB800BFD662 /* AnimalsFeature.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalsFeature.swift; sourceTree = "<group>"; };
+		831AFF9C2E9D31DD00CA41C6 /* AnimalsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalsListView.swift; sourceTree = "<group>"; };
+		831AFFA12E9D4B9C00CA41C6 /* ImagePlaceholder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePlaceholder.swift; sourceTree = "<group>"; };
+		831AFFA32E9D64D300CA41C6 /* AnimalTileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalTileView.swift; sourceTree = "<group>"; };
+		831AFFA82E9E706100CA41C6 /* AnimalFactsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalFactsView.swift; sourceTree = "<group>"; };
+		831AFFAA2E9E708D00CA41C6 /* AnimalFactsFeature.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalFactsFeature.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -51,6 +68,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				831A47C22E9C1F4100BFD662 /* ComposableArchitecture in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +96,7 @@
 				831A47952E9BFCFF00BFD662 /* AnimalsTestAppTests */,
 				831A479F2E9BFCFF00BFD662 /* AnimalsTestAppUITests */,
 				831A47832E9BFCFE00BFD662 /* Products */,
+				831A47C02E9C1F2300BFD662 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -94,6 +113,11 @@
 		831A47842E9BFCFE00BFD662 /* AnimalsTestApp */ = {
 			isa = PBXGroup;
 			children = (
+				831AFF9E2E9D4B7A00CA41C6 /* Views */,
+				831A47B92E9C1B4F00BFD662 /* Features */,
+				831A47B52E9C040500BFD662 /* Service */,
+				831A47B02E9BFF6800BFD662 /* Models */,
+				831A47AF2E9BFF5F00BFD662 /* Store */,
 				831A47852E9BFCFE00BFD662 /* AnimalsTestAppApp.swift */,
 				831A47872E9BFCFE00BFD662 /* ContentView.swift */,
 				831A47892E9BFCFF00BFD662 /* Assets.xcassets */,
@@ -127,6 +151,72 @@
 			path = AnimalsTestAppUITests;
 			sourceTree = "<group>";
 		};
+		831A47AF2E9BFF5F00BFD662 /* Store */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Store;
+			sourceTree = "<group>";
+		};
+		831A47B02E9BFF6800BFD662 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				831A47B12E9C039300BFD662 /* Animal.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		831A47B52E9C040500BFD662 /* Service */ = {
+			isa = PBXGroup;
+			children = (
+				831A47B32E9C03FF00BFD662 /* AnimalsService.swift */,
+			);
+			path = Service;
+			sourceTree = "<group>";
+		};
+		831A47B92E9C1B4F00BFD662 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				831AFFA52E9E703600CA41C6 /* Facts */,
+				831AFF992E9D31B500CA41C6 /* List */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		831A47C02E9C1F2300BFD662 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		831AFF992E9D31B500CA41C6 /* List */ = {
+			isa = PBXGroup;
+			children = (
+				831A47BA2E9C1BB800BFD662 /* AnimalsFeature.swift */,
+				831AFF9C2E9D31DD00CA41C6 /* AnimalsListView.swift */,
+			);
+			path = List;
+			sourceTree = "<group>";
+		};
+		831AFF9E2E9D4B7A00CA41C6 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				831AFFA12E9D4B9C00CA41C6 /* ImagePlaceholder.swift */,
+				831AFFA32E9D64D300CA41C6 /* AnimalTileView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		831AFFA52E9E703600CA41C6 /* Facts */ = {
+			isa = PBXGroup;
+			children = (
+				831AFFA82E9E706100CA41C6 /* AnimalFactsView.swift */,
+				831AFFAA2E9E708D00CA41C6 /* AnimalFactsFeature.swift */,
+			);
+			path = Facts;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -143,6 +233,9 @@
 			dependencies = (
 			);
 			name = AnimalsTestApp;
+			packageProductDependencies = (
+				831A47C12E9C1F4100BFD662 /* ComposableArchitecture */,
+			);
 			productName = AnimalsTestApp;
 			productReference = 831A47822E9BFCFE00BFD662 /* AnimalsTestApp.app */;
 			productType = "com.apple.product-type.application";
@@ -215,6 +308,9 @@
 				Base,
 			);
 			mainGroup = 831A47792E9BFCFE00BFD662;
+			packageReferences = (
+				831A47BD2E9C1EC800BFD662 /* XCRemoteSwiftPackageReference "swift-composable-architecture" */,
+			);
 			productRefGroup = 831A47832E9BFCFE00BFD662 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -257,8 +353,16 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				831AFFAB2E9E708D00CA41C6 /* AnimalFactsFeature.swift in Sources */,
 				831A47882E9BFCFE00BFD662 /* ContentView.swift in Sources */,
+				831AFFA22E9D4B9C00CA41C6 /* ImagePlaceholder.swift in Sources */,
+				831AFFA42E9D64D300CA41C6 /* AnimalTileView.swift in Sources */,
+				831A47B42E9C03FF00BFD662 /* AnimalsService.swift in Sources */,
+				831AFF9D2E9D31DD00CA41C6 /* AnimalsListView.swift in Sources */,
 				831A47862E9BFCFE00BFD662 /* AnimalsTestAppApp.swift in Sources */,
+				831AFFA92E9E706100CA41C6 /* AnimalFactsView.swift in Sources */,
+				831A47BB2E9C1BB800BFD662 /* AnimalsFeature.swift in Sources */,
+				831A47B22E9C039300BFD662 /* Animal.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -588,6 +692,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		831A47BD2E9C1EC800BFD662 /* XCRemoteSwiftPackageReference "swift-composable-architecture" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/pointfreeco/swift-composable-architecture";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.22.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		831A47C12E9C1F4100BFD662 /* ComposableArchitecture */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 831A47BD2E9C1EC800BFD662 /* XCRemoteSwiftPackageReference "swift-composable-architecture" */;
+			productName = ComposableArchitecture;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 831A477A2E9BFCFE00BFD662 /* Project object */;
 }
