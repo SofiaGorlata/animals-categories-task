@@ -12,15 +12,12 @@ struct ImagePlaceholder: View {
         VStack {
             ProgressView()
                 .padding()
-                .font(.largeTitle)
+                .foregroundStyle(.white)
             Text("Loading...")
+                .foregroundStyle(.white)
         }
-        .padding(.vertical, 50)
         .frame(height: 180)
         .frame(width: 180)
-        .background {
-            //Color.gray.opacity(0.4)
-        }
     }
 }
 
