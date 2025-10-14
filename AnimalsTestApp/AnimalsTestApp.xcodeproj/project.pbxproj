@@ -23,6 +23,8 @@
 		831AFFA42E9D64D300CA41C6 /* AnimalTileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 831AFFA32E9D64D300CA41C6 /* AnimalTileView.swift */; };
 		831AFFA92E9E706100CA41C6 /* AnimalFactsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 831AFFA82E9E706100CA41C6 /* AnimalFactsView.swift */; };
 		831AFFAB2E9E708D00CA41C6 /* AnimalFactsFeature.swift in Sources */ = {isa = PBXBuildFile; fileRef = 831AFFAA2E9E708D00CA41C6 /* AnimalFactsFeature.swift */; };
+		831AFFAE2E9EC3EF00CA41C6 /* AnimalFactCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 831AFFAD2E9EC3EF00CA41C6 /* AnimalFactCard.swift */; };
+		831AFFB02E9EDCFF00CA41C6 /* ComingSoonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 831AFFAF2E9EDCFF00CA41C6 /* ComingSoonView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -61,6 +63,8 @@
 		831AFFA32E9D64D300CA41C6 /* AnimalTileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalTileView.swift; sourceTree = "<group>"; };
 		831AFFA82E9E706100CA41C6 /* AnimalFactsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalFactsView.swift; sourceTree = "<group>"; };
 		831AFFAA2E9E708D00CA41C6 /* AnimalFactsFeature.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalFactsFeature.swift; sourceTree = "<group>"; };
+		831AFFAD2E9EC3EF00CA41C6 /* AnimalFactCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalFactCard.swift; sourceTree = "<group>"; };
+		831AFFAF2E9EDCFF00CA41C6 /* ComingSoonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComingSoonView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -204,6 +208,8 @@
 			children = (
 				831AFFA12E9D4B9C00CA41C6 /* ImagePlaceholder.swift */,
 				831AFFA32E9D64D300CA41C6 /* AnimalTileView.swift */,
+				831AFFAD2E9EC3EF00CA41C6 /* AnimalFactCard.swift */,
+				831AFFAF2E9EDCFF00CA41C6 /* ComingSoonView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -357,11 +363,13 @@
 				831A47882E9BFCFE00BFD662 /* ContentView.swift in Sources */,
 				831AFFA22E9D4B9C00CA41C6 /* ImagePlaceholder.swift in Sources */,
 				831AFFA42E9D64D300CA41C6 /* AnimalTileView.swift in Sources */,
+				831AFFAE2E9EC3EF00CA41C6 /* AnimalFactCard.swift in Sources */,
 				831A47B42E9C03FF00BFD662 /* AnimalsService.swift in Sources */,
 				831AFF9D2E9D31DD00CA41C6 /* AnimalsListView.swift in Sources */,
 				831A47862E9BFCFE00BFD662 /* AnimalsTestAppApp.swift in Sources */,
 				831AFFA92E9E706100CA41C6 /* AnimalFactsView.swift in Sources */,
 				831A47BB2E9C1BB800BFD662 /* AnimalsFeature.swift in Sources */,
+				831AFFB02E9EDCFF00CA41C6 /* ComingSoonView.swift in Sources */,
 				831A47B22E9C039300BFD662 /* Animal.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
