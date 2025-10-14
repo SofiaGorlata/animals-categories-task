@@ -17,8 +17,7 @@ struct AnimalFactsFeature {
         var currentIndex: Int = 0
         
         var facts: [AnimalFact]  {
-            guard let facts = animal.content else { return [] }
-            return facts
+            return animal.facts
         }
     }
     
@@ -37,7 +36,7 @@ struct AnimalFactsFeature {
             case .onAppear:
                 return .none
             case .nextFact:
-                if let animalContentList = state.animal.content, state.currentIndex < animalContentList.count - 1 {
+                if state.currentIndex < state.facts.count - 1 {
                     state.currentIndex += 1
                 }
                 return .none

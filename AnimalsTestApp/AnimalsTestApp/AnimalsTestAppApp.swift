@@ -14,7 +14,7 @@ struct AnimalsTestAppApp: App {
         AnimalsFeature()
             ._printChanges()
     }
-
+    
     var body: some Scene {
         WindowGroup {
             AnimalsListView(store: AnimalsTestAppApp.store)
