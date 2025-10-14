@@ -38,7 +38,7 @@ struct AnimalsFeature {
                 state.error = nil
                 return .run { send in
                     do {
-                        let animals = try await animalService.fetchAnimals()
+                        let animals = try await animalService.fetchAnimals().sorted(by: { $0.order < $1.order})
                         await send(.loaded(.success(animals)))
                     } catch let networkError as NetworkError {
                         await send(.loaded(.failure(networkError)))
