@@ -6,12 +6,18 @@
 //
 
 import SwiftUI
+import ComposableArchitecture
 
 @main
 struct AnimalsTestAppApp: App {
+    static let store = Store(initialState: AnimalsFeature.State()) {
+        AnimalsFeature()
+            ._printChanges()
+    }
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            AnimalsListView(store: AnimalsTestAppApp.store)
         }
     }
 }
