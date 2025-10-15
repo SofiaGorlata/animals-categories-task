@@ -58,7 +58,10 @@ struct AnimalsFeature {
                 return .none
                 
             case let .animalTapped(animal):
-                state.path.append(AnimalFactsFeature.State(animal: animal))
+                if !animal.facts.isEmpty {
+                    state.path.append(AnimalFactsFeature.State(animal: animal))
+                }
+                
                 return .none
                 
             case .path:
@@ -69,38 +72,3 @@ struct AnimalsFeature {
         }
     }
 }
-//
-//
-//func reduce(into state: inout State, action: Action) -> Effect<Action> {
-//    switch action {
-//    case .onAppear:
-//        print("here")
-//        guard state.animals.isEmpty else { return .none }
-//        
-//        state.isLoading = true
-//        state.error = nil
-//        
-//        return .run { send in
-//            do {
-//                let animals = try await animalService.fetchAnimals()
-//                await send(.loaded(.success(animals)))
-//            } catch {
-//                await send(.loaded(.failure(.noData)))
-//            }
-//        }
-//        
-//    case let .loaded(.success(animals)):
-//        state.isLoading = false
-//        state.animals = animals
-//        return .none
-//        
-//    case let .loaded(.failure(error)):
-//        state.isLoading = false
-//        state.error = "Error occured"
-//        return .none
-//    case .animalTapped(animal):
-//        state.selectedAnimal = AnimalFactsFeature.State(animal: animal)
-//        return .none
-//    }
-//}
-//
