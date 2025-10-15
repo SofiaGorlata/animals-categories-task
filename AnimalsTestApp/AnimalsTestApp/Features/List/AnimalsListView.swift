@@ -19,21 +19,26 @@ struct AnimalsListView: View {
                 if store.isLoading {
                     ProgressView("Loading")
                 } else {
-                    List(store.animals) { animal in
-                        AnimalTileView(animal: animal)
-                            .onTapGesture {
-                                store.send(.animalTapped(animal))
-                            }
-                            .listRowSeparator(.hidden)
-                            .listRowBackground(Color.clear)
+                    ScrollView {
+                        ForEach(
+                            Array(store.animals.enumerated()),
+                            id: \.offset
+                        ) { index, animal in
+                            AnimalTileView(animal: animal)
+                                .onTapGesture {
+                                    store.send(.animalTapped(animal))
+                                }
+                                .listRowSeparator(.hidden)
+                                .listRowBackground(Color.clear)
+                                .listRowInsets(EdgeInsets())
+                        }
                     }
-                    .listStyle(.plain)
                 }
             }
             .task {  await store.send(.onAppear).finish() }
         } destination: {
             factsStore in
-                AnimalFactsView(store: factsStore)
+            AnimalFactsView(store: factsStore)
         }
     }
 }
