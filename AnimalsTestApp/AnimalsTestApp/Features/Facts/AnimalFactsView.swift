@@ -14,48 +14,28 @@ struct AnimalFactsView: View {
     var body: some View {
         VStack {
             if store.facts.isEmpty {
-                ProgressView("Loading")
+                ProgressView("Loading...")
                     .task { await store.send(.onAppear).finish() }
             } else {
                 TabView(selection: $store.currentIndex) {
                     ForEach(Array(store.facts.enumerated()), id: \.offset) { index, fact in
-                        VStack(spacing: 16) {
-                            AsyncImage(url: fact.image) { image in
-                                image
-                                    .resizable()
-                                    .scaledToFit()
-                            } placeholder: {
-                                ProgressView()
-                            }
-                            .frame(height: 250)
-                            .clipShape(RoundedRectangle(cornerRadius: 16))
-                            
-                            Text(fact.fact)
-                                .font(.title3)
-                                .multilineTextAlignment(.center)
-                                .padding()
-                            Spacer()
-                            HStack {
-                                Button("Previous") { store.send(.previousFact) }
-                                    .disabled(store.currentIndex == 0)
-                                
-                                Spacer()
-                                
-                                Button("Next") { store.send(.nextFact) }
-                                    .disabled(store.currentIndex == store.facts.count - 1)
-                            }
-                            .padding(.horizontal)
-                        }
+                        AnimalFactCard(
+                            fact: fact,
+                            currentIndex: store.currentIndex,
+                            totalCount: store.facts.count,
+                            onNext: { store.send(.nextFact) },
+                            onPrevious: { store.send(.previousFact) }
+                        )
                         .tag(index)
-                        .padding()
                     }
                 }
                 .tabViewStyle(.page(indexDisplayMode: .never))
                 .animation(.easeInOut, value: store.currentIndex)
             }
         }
-        //            .navigationTitle(store.animal.name)
-        //            .navigationBarTitleDisplayMode(.inline)
+        .navigationTitle(store.animal.title)
+        .navigationBarTitleDisplayMode(.inline)
+        .toolbarColorScheme(.light, for: .navigationBar)
     }
 }
 
