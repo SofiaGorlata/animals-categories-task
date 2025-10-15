@@ -7,6 +7,9 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		830C4B502E9F7DD600C76CBB /* Dependencies.swift in Sources */ = {isa = PBXBuildFile; fileRef = 830C4B4F2E9F7DD600C76CBB /* Dependencies.swift */; };
+		830C4B522E9F7DF400C76CBB /* NetworkError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 830C4B512E9F7DEC00C76CBB /* NetworkError.swift */; };
+		830C4B552E9F7E4300C76CBB /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 830C4B542E9F7E4300C76CBB /* Constants.swift */; };
 		831A47862E9BFCFE00BFD662 /* AnimalsTestAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 831A47852E9BFCFE00BFD662 /* AnimalsTestAppApp.swift */; };
 		831A47882E9BFCFE00BFD662 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 831A47872E9BFCFE00BFD662 /* ContentView.swift */; };
 		831A478A2E9BFCFF00BFD662 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 831A47892E9BFCFF00BFD662 /* Assets.xcassets */; };
@@ -45,6 +48,9 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		830C4B4F2E9F7DD600C76CBB /* Dependencies.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dependencies.swift; sourceTree = "<group>"; };
+		830C4B512E9F7DEC00C76CBB /* NetworkError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkError.swift; sourceTree = "<group>"; };
+		830C4B542E9F7E4300C76CBB /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
 		831A47822E9BFCFE00BFD662 /* AnimalsTestApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AnimalsTestApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		831A47852E9BFCFE00BFD662 /* AnimalsTestAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalsTestAppApp.swift; sourceTree = "<group>"; };
 		831A47872E9BFCFE00BFD662 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -93,6 +99,22 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		830C4B4E2E9F7DB700C76CBB /* DI */ = {
+			isa = PBXGroup;
+			children = (
+				830C4B4F2E9F7DD600C76CBB /* Dependencies.swift */,
+			);
+			path = DI;
+			sourceTree = "<group>";
+		};
+		830C4B532E9F7E3200C76CBB /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				830C4B542E9F7E4300C76CBB /* Constants.swift */,
+			);
+			path = Common;
+			sourceTree = "<group>";
+		};
 		831A47792E9BFCFE00BFD662 = {
 			isa = PBXGroup;
 			children = (
@@ -117,11 +139,12 @@
 		831A47842E9BFCFE00BFD662 /* AnimalsTestApp */ = {
 			isa = PBXGroup;
 			children = (
+				830C4B532E9F7E3200C76CBB /* Common */,
+				830C4B4E2E9F7DB700C76CBB /* DI */,
 				831AFF9E2E9D4B7A00CA41C6 /* Views */,
 				831A47B92E9C1B4F00BFD662 /* Features */,
 				831A47B52E9C040500BFD662 /* Service */,
 				831A47B02E9BFF6800BFD662 /* Models */,
-				831A47AF2E9BFF5F00BFD662 /* Store */,
 				831A47852E9BFCFE00BFD662 /* AnimalsTestAppApp.swift */,
 				831A47872E9BFCFE00BFD662 /* ContentView.swift */,
 				831A47892E9BFCFF00BFD662 /* Assets.xcassets */,
@@ -155,13 +178,6 @@
 			path = AnimalsTestAppUITests;
 			sourceTree = "<group>";
 		};
-		831A47AF2E9BFF5F00BFD662 /* Store */ = {
-			isa = PBXGroup;
-			children = (
-			);
-			path = Store;
-			sourceTree = "<group>";
-		};
 		831A47B02E9BFF6800BFD662 /* Models */ = {
 			isa = PBXGroup;
 			children = (
@@ -173,6 +189,7 @@
 		831A47B52E9C040500BFD662 /* Service */ = {
 			isa = PBXGroup;
 			children = (
+				830C4B512E9F7DEC00C76CBB /* NetworkError.swift */,
 				831A47B32E9C03FF00BFD662 /* AnimalsService.swift */,
 			);
 			path = Service;
@@ -360,8 +377,11 @@
 			buildActionMask = 2147483647;
 			files = (
 				831AFFAB2E9E708D00CA41C6 /* AnimalFactsFeature.swift in Sources */,
+				830C4B522E9F7DF400C76CBB /* NetworkError.swift in Sources */,
 				831A47882E9BFCFE00BFD662 /* ContentView.swift in Sources */,
 				831AFFA22E9D4B9C00CA41C6 /* ImagePlaceholder.swift in Sources */,
+				830C4B502E9F7DD600C76CBB /* Dependencies.swift in Sources */,
+				830C4B552E9F7E4300C76CBB /* Constants.swift in Sources */,
 				831AFFA42E9D64D300CA41C6 /* AnimalTileView.swift in Sources */,
 				831AFFAE2E9EC3EF00CA41C6 /* AnimalFactCard.swift in Sources */,
 				831A47B42E9C03FF00BFD662 /* AnimalsService.swift in Sources */,
